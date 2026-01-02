@@ -31,3 +31,4 @@ urlpatterns = [
     # path('template1/',views.temp1),
     # path('template2/',views.temp2),
 ]+static(settings.MEDIA_URL,document_root=settings.MEDIA_ROOT)
+
